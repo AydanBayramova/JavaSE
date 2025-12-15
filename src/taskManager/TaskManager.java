@@ -8,7 +8,6 @@ public class TaskManager {
     ArrayList<Task> tasks = new ArrayList<>();
     Integer nextId = 1;
 
-
     public void addTask(String title, String description) {
         Task task = new Task(nextId++, title, description, false);
         tasks.add(task);

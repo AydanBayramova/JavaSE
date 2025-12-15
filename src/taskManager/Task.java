@@ -58,6 +58,4 @@ public class Task {
     public void markAsCompleted() {
         isCompleted = true;
     }
-
-
 }
