@@ -15,28 +15,28 @@ public class Account {
 
     public void setAccountNumber(String accountNumber) {
 
-        if (accountNumber != null && !accountNumber.isEmpty() && accountNumber.length() >= 4) {
-            this.accountNumber = accountNumber;
-        } else {
-            System.out.println("Invalid account number");
+        if (accountNumber == null || accountNumber.length()<4) {
+            System.out.println("ERROR DURING SET ACCOUNT NUMBER");
+            return;
         }
+        this.accountNumber = accountNumber;
     }
 
     public void setOwnerName(String ownerName) {
 
-        if (ownerName != null && !ownerName.isEmpty() && ownerName.length() >= 3) {
-            this.ownerName = ownerName;
-        } else {
+        if (ownerName == null || ownerName.length() < 3) {
             System.out.println("Invalid owner name");
+            return;
         }
+        this.ownerName = ownerName;
     }
 
     public void setBalance(double balance) {
-        if (balance >= 0) {
-            this.balance = balance;
-        } else {
+        if (balance < 0) {
             System.out.println("Balance cannot negative");
+            return;
         }
+        this.balance = balance;
     }
 
     public Account(String accountNumber, String ownerName, double balance) {
@@ -48,19 +48,19 @@ public class Account {
 
 
     public void deposit(double amount) {
-        if (amount >= 0) {
-            this.balance += amount;
-        } else {
+        if (amount < 0) {
             System.out.println("Amount can't be negative");
+            return;
         }
+        this.balance += amount;
     }
 
     public void withdraw(double amount) {
-        if (balance >= amount) {
-            this.balance -= amount;
-        } else {
+        if (balance < amount) {
             System.out.println("Not enough money to withdraw");
+            return;
         }
+        this.balance -= amount;
     }
 
     public String getAccountNumber() {
