@@ -1,0 +1,35 @@
+1.  Arraylist index base data structuresdi Arraylistde heapde tam sekilde saxlanir
+ bir refereance gedir stackde ve hemin referansda hamsi saxlanilir.Arraylist dinamik olculu datat structuresdir.
+ Arraylistin default caoacityci 10 gotrurlur ve eger dolarsa 50 faizi qeder artilir.
+ Linkedlist heapde ayri-ayriliqda yerlesir muxtelif yerlerde ve linkedlistlerde nodelar var ve her bir node digerile next ile elaqenilir ozunun ise prev-ni saxlayir.
+ Ilk node head adlanir ve onun head-i null olur  sonuncu tail olur ve onunda previ null olur.Linkedlist index base olmadigi ucun biz get etmek istesek get delete emeliyyatlari serfeli olmur
+ 2.HashMap key value mentiqli data structuresdir key deyerler unique olmalidir.Default 16 bucket olur ve
+  load factora catdiqda yenisi yaradilir ve hashcode uygun hesbalanib yerlesdirilir.
+HashSet ozunde dublicate saxlamayan data structuresdir bunun sebebi ise onun arxada
+ hashmap isletmesidir. Hashmapdaki key ancaq unique deyerler saxladigi ucun biz bu zaman dublicate saxlaya bilmerik
+3.Javada bize mueyyen obyektlerin sort edilmesi verildkde biz onlari sort etmek ucun comparable ve comparatordan istifade edirik.Comparable campareTo metodu ise yazilir ve classda natural ordering edilir amma
+ comparator ise compare ile yazilir ve  biz custom sort ve lambdalar ile sort emeliyyatlarini heyata kecire bilirik mutelif category ve ya xussuiyyetlere gore.
+ 4.Streamler javada bir axindir ardicilliqdir hansiki biz lambdalar istifade ederek streamleri yarada bilerik.
+ Streamlerin en arxa hissesinde fucntional interfaceler var functional interface 1 abstract classi olan metoddur.
+ Fntional interfacelerden suplier cunsomer predicatei numune gostere bielrik.filer, map,toList ve kimi metodlar var.
+5.Stramlerde intermadiete ve terminal operationalr var intermadieate operation olduqdda daha cox bizden stream teleb edir ve axin davam edir
+eger biz termianl sonalndirici operation yazsaq bu zaman bizden hecne yazmamgi teleb edilmir sadece collect,
+forEach,toList bunlar termianl operatora aid edile bilir
+6.Optional bir qutu duusnsek biz o qutudan melumatlari goturub baxiriq ki axtardigim hemin data orada var ya yoxx.
+Optinolada optinal.of var hansiki null deyer qebul edenmir, optional.nullable var hansiki null deyerde qebul ede bilir eger biz umumi empt olub olmadigini yoxlamq isteyriikse bu zaman isEmpity
+ ile null olub olmadigini yoxlayriiq.isPresent ile de if sertinde yoxlaya bilerik;
+7.Exceptonlar 2 nov olur runtime ve compile time exception.Runtime exceptiona uncekecek exception compile time exceptiona ise checked exception aiddir;
+eger bizim business logicimize uygun her hansisa bir erroru tutmaq lazim olarsa bu zaman biz custom exception yaradiriq meselen DblicateStudentId adli exception classi yaradilri ve extend Exceptiondan atiriq
+8.Abstract class ozunde abstract field saxlayir esasen fieldlere esasen saxlayir.
+Interfacede ise metodlar saxlanilir interfaceden isteniln sayda implement etmek mumkundur
+9. private int id;
+
+       private String name;
+
+       private String department;
+
+       private double salary;
+       inheriatencede extend  edirik
+
+       polimorfim ise bir classin ozunu basqa sekilde gostermesidirn
+10. string immutbledir stringbuilder is mutabledir
